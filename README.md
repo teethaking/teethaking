@@ -18,7 +18,7 @@ I'm **Tobechukwu Emmanuel Agbaji**, a blockchain developer based in **Kaduna, Ni
 
 - 🔐 **Lead developer of [keygate-stellar](https://github.com/TeethakingBuilds/keygate-contracts)** — capability-based access control for Soroban. Five contracts live on Stellar Testnet, with a working demo and TypeScript SDK.
 - 🛠️ **Maintainer on [Neziahtech/streampay](https://github.com/Neziahtech/streampay)** — I review community PRs, triage and assign issues, and merge. In one sweep I merged 10 of 13 open PRs.
-- 🏆 **Drips Stellar Wave 11: 6,750 points, 33 issues resolved** across Stellar ecosystem repos (streampay, sorolens, Quay, Concord, Xelma).
+- 🏆 **Drips Stellar Wave 11: 33 issues resolved** across Stellar ecosystem repos (streampay, sorolens, Quay, Concord, Xelma).
 - 🎯 **Currently:** applying for the Stellar Community Fund Build Award for keygate-stellar, and looking for paid remote work — full-time or contract.
 
 ---
