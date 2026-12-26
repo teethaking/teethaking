@@ -14,27 +14,27 @@
 
 ## 👋 About Me
 
-I'm **Tobechukwu Emmanuel Agbaji**, a blockchain developer based in **Kaduna, Nigeria**, working remotely. I build on **Stellar and Soroban** — smart contracts, SDKs, and the demo apps that prove they work.
+I'm **Tobechukwu Emmanuel Agbaji**, a blockchain developer based in **Nigeria**, working remotely. I build on **Stellar and Soroban** — smart contracts, SDKs, and the demo apps that prove they work.
 
-- 🔐 **Lead developer of [keygate-stellar](https://github.com/TeethakingBuilds/keygate-contracts)** — capability-based access control for Soroban. Five contracts live on Stellar Testnet, with a working demo and TypeScript SDK.
+- 🔐 **Lead developer of [keygate](https://github.com/NexaForgeLabs/keygate)** — capability-based access control for Soroban. Five contracts live on Stellar Testnet, with a working demo and TypeScript SDK.
 - 🛠️ **Maintainer on [Neziahtech/streampay](https://github.com/Neziahtech/streampay)** — I review community PRs, triage and assign issues, and merge. In one sweep I merged 10 of 13 open PRs.
 - 🏆 **Drips Stellar Wave 11: 33 issues resolved** across Stellar ecosystem repos (streampay, sorolens, Quay, Concord, Xelma).
-- 🎯 **Currently:** applying for the Stellar Community Fund Build Award for keygate-stellar, and looking for paid remote work — full-time or contract.
+- 🎯 **Currently:** applying for the Stellar Community Fund Build Award for keygate, and looking for paid remote work — full-time or contract.
 
 ---
 
 ## 🚀 What I'm Building
 
-### [keygate-stellar](https://github.com/TeethakingBuilds/keygate-contracts) — Guardrails for Stellar payments
+### [keygate](https://github.com/NexaForgeLabs/keygate) — Guardrails for Stellar payments
 
 Teams, DAOs and businesses holding USDC on Stellar have no on-chain way to enforce spending rules. One compromised key drains everything; multisigs can't express limits or per-recipient rules.
 
 Keygate fixes that: a core capability registry, a policy engine (daily/monthly limits, allowlists, approval thresholds), a latching circuit breaker, an m-of-n multisig relay, and a payments contract. Spending rules are enforced **on-chain, in the same call as the transfer** — no backend holds keys.
 
 - ✅ **v0.1.0 live on Stellar Testnet** — a policy-routed 1 USDC payment proven on-chain
-- ✅ **[Live demo](https://keygate-stellar.netlify.app)** with 8-wallet connect (Varial, xBull, Albedo, Rabet, Lobstr, Hana, HOT Wallet, Klever)
+- ✅ **[Live demo](https://keygate-stellar.vercel.app)** with 8-wallet connect (Varial, xBull, Albedo, Rabet, Lobstr, Hana, HOT Wallet, Klever)
 - ✅ **TypeScript SDK** (186 tests) + decision server + demo (38 web tests)
-- 📄 [Contracts](https://github.com/TeethakingBuilds/keygate-contracts) · [Client / SDK](https://github.com/TeethakingBuilds/keygate-client) · [Server](https://github.com/TeethakingBuilds/keygate-server)
+- 📄 [Contracts](https://github.com/NexaForgeLabs/keygate/tree/main/contracts) · [Client / SDK](https://github.com/NexaForgeLabs/keygate/tree/main/packages/client) · [Server](https://github.com/NexaForgeLabs/keygate/tree/main/packages/server)
 
 ---
 
@@ -63,11 +63,11 @@ Keygate fixes that: a core capability registry, a policy engine (daily/monthly l
 
 | Project | What it is |
 |---|---|
-| [**keygate-stellar**](https://github.com/TeethakingBuilds/keygate-contracts) | Capability-based access control for Soroban — 5 contracts on testnet, TS SDK, live demo |
+| [**keygate-stellar**](https://github.com/NexaForgeLabs/keygate/tree/main/contracts) | Capability-based access control for Soroban — 5 contracts on testnet, TS SDK, live demo |
 | [**Ezocha Farm Services**](https://ezocha-farm-website.vercel.app) | Business site for an agribusiness (119-photo gallery, videos) + password-protected admin panel so the owner edits content from a phone |
 | [**BotStickers**](https://github.com/teethaking/BotStickers) | WhatsApp sticker bot (Baileys, Node 20) on Railway — photo/video/link stickers, production fixes for ffmpeg, yt-dlp and compression |
 
-More open source at [github.com/teethaking](https://github.com/teethaking) and the [TeethakingBuilds](https://github.com/TeethakingBuilds) org (admin).
+More open source at [github.com/teethaking](https://github.com/teethaking) and the [NexaForgeLabs](https://github.com/NexaForgeLabs) org (admin).
 
 ---
 
